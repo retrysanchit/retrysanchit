@@ -56,99 +56,125 @@ More work is available in my [repositories](https://github.com/retrysanchit?tab=
 
 ---
 
-<div align="center">
+<div align="left">
 
 ## Tech Stack
 
-</div>
-
-<details open>
+<details close>
 <summary><b>Languages</b></summary>
 <br/>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=flat-square&logo=typescript&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011.svg?style=flat-square&logo=gnu-bash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB.svg?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C.svg?style=flat-square&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4.svg?style=flat-square&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396.svg?style=flat-square&logo=java&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011.svg?style=flat-square&logo=gnubash&logoColor=white)
 
 </details>
 
-<details open>
-<summary><b>Frontend</b></summary>
+<details close>
+<summary><b>Frontend & Frontend Frameworks</b></summary>
 <br/>
 
-![React](https://img.shields.io/badge/React-%2320232A.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=flat-square&logo=bootstrap&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88.svg?style=flat-square&logo=redux&logoColor=white)
-<!-- ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) -->
+![React](https://img.shields.io/badge/React-20232A.svg?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=flat-square&logo=next.js&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC.svg?style=flat-square&logo=redux&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384.svg?style=flat-square&logo=chartdotjs&logoColor=white)
 
 </details>
 
-<details open>
-<summary><b>Backend</b></summary>
+<details close>
+<summary><b>Backend & Backend Frameworks</b></summary>
 <br/>
 
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933.svg?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000.svg?style=flat-square&logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000.svg?style=flat-square&logo=fastify&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000.svg?style=flat-square&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688.svg?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=flat-square&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000.svg?style=flat-square&logo=jsonwebtokens&logoColor=white)
-<!-- ![Socket.io](https://img.shields.io/badge/Socket.IO-010101.svg?style=flat-square&logo=socket.io&logoColor=white) -->
-<!-- ![n8n](https://img.shields.io/badge/n8n-EF476F?style=flat-square&logo=n8n&logoColor=white) -->
 
 </details>
 
-<details open>
+<details close>
+<summary><b>Full-Stack Frameworks</b></summary>
+<br/>
+
+![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=flat-square&logo=next.js&logoColor=white)
+
+</details>
+
+<details close>
+<summary><b>CSS Frameworks & UI Libraries</b></summary>
+<br/>
+
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4.svg?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3.svg?style=flat-square&logo=bootstrap&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF.svg?style=flat-square&logo=mui&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795.svg?style=flat-square&logo=chakraui&logoColor=white)
+![DaisyUI](https://img.shields.io/badge/DaisyUI-1AD1A5.svg?style=flat-square&logo=daisyui&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000.svg?style=flat-square&logo=shadcnui&logoColor=white)
+
+</details>
+
+<details close>
 <summary><b>Databases</b></summary>
 <br/>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248.svg?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-<!-- ![Redis](https://img.shields.io/badge/Redis-DC382D.svg?style=flat-square&logo=redis&logoColor=white) -->
-<!-- ![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=flat-square&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) -->
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=flat-square&logo=postgresql&logoColor=white)
 
 </details>
 
-<details open>
-<summary><b>Cloud and DevOps</b></summary>
+<details close>
+<summary><b>Cloud & DevOps</b></summary>
 <br/>
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazonaws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900.svg?style=flat-square&logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624.svg?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF.svg?style=flat-square&logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639.svg?style=flat-square&logo=nginx&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000.svg?style=flat-square&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=flat-square&logo=digitalocean&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020.svg?style=flat-square&logo=cloudflare&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF.svg?style=flat-square&logo=digitalocean&logoColor=white)
 
 </details>
 
-<details open>
-<summary><b>AI</b></summary>
+<details close>
+<summary><b>AI & AI Tools</b></summary>
 <br/>
 
-![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=flat-square&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-000000?style=flat-square&logo=google&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757.svg?style=flat-square&logo=claude&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20Code-D97757.svg?style=flat-square&logo=claudecode&logoColor=white)
+![GPT Models](https://img.shields.io/badge/GPT_Models-74AA9C.svg?style=flat-square&logo=openai&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-000000.svg?style=flat-square&logo=openai&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2.svg?style=flat-square&logo=openrouter&logoColor=white)
+![Cline](https://img.shields.io/badge/Cline-000000.svg?style=flat-square&logo=cline&logoColor=white)
 
 </details>
 
-<details open>
+<details close>
 <summary><b>Tools</b></summary>
 <br/>
 
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat-square&logo=notion&logoColor=white)
-<!-- ![Jira](https://img.shields.io/badge/Jira-%230A0FFF.svg?style=flat-square&logo=jira&logoColor=white) -->
+![Git](https://img.shields.io/badge/Git-F05032.svg?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37.svg?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E.svg?style=flat-square&logo=figma&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000.svg?style=flat-square&logo=notion&logoColor=white)
+
+</details>
+
+<details close>
+<summary><b>Other Frameworks & Libraries</b></summary>
+<br/>
+
+![Three.js](https://img.shields.io/badge/Three.js-000000.svg?style=flat-square&logo=threedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F.svg?style=flat-square&logo=electron&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD.svg?style=flat-square&logo=jquery&logoColor=white)
 
 </details>
 

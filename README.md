@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile_banner.png" alt="Sanchit Bishwakarma GitHub Banner" />
+  <img src="l.5.png" alt="Sanchit Bishwakarma GitHub Banner" />
 
   <br><br>
 

@@ -1,19 +1,18 @@
+# Sanchit Bishwakarma
+<div>
+  <img src="https://img.shields.io/badge/Software-Engineer-eb00f6?logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=JobLessGod&label=Profile%20views&color=blueviolet&style=flat&logo=github&logoColor=white" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Location-Kathmandu%2C%20Nepal-EA4335?style=flat&logo=googlemaps&logoColor=white" alt="Location" />
+</div>
+<br>
+
+
+
 <div align="center">
   <img src="l.5.png" alt="Sanchit Bishwakarma GitHub Banner" />
-
-  <br><br>
-
-  <a href="#">
-    <img src="https://komarev.com/ghpvc/?username=JobLessGod&label=Profile%20views&color=blueviolet&style=flat&logo=github&logoColor=white" alt="Profile views" />
-  </a>
-  <a href="https://github.com/retrysanchit">
-    <img src="https://img.shields.io/badge/Location-Kathmandu%2C%20Nepal-EA4335?style=flat&logo=googlemaps&logoColor=white" alt="Location" />
-  </a>
 </div>
 
 <br>
-
-# Hi, I'm Sanchit Bishwakarma
 
 **Full Stack Developer** from Kathmandu, Nepal. I build web applications and turn ideas into working products. With 3+ years of experience in the MERN stack, I am now going deeper into Python, cloud and DevOps (AWS, Linux, CI/CD).
 
@@ -29,7 +28,7 @@ const sanchit = {
 };
 ```
 
----
+
 
 ## Quick Overview
 
@@ -42,7 +41,7 @@ const sanchit = {
 | **Location** | Kathmandu, Nepal |
 | **Contact** | [sanchitbishwakarma91@gmail.com](mailto:sanchitbishwakarma91@gmail.com) |
 
----
+
 
 ## Featured Projects
 
@@ -54,7 +53,7 @@ const sanchit = {
 
 More work is available in my [repositories](https://github.com/retrysanchit?tab=repositories).
 
----
+
 
 <div align="left">
 
@@ -178,7 +177,6 @@ More work is available in my [repositories](https://github.com/retrysanchit?tab=
 
 </details>
 
----
 
 <div align="center">
 
@@ -187,18 +185,4 @@ More work is available in my [repositories](https://github.com/retrysanchit?tab=
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=retrysanchit&theme=github_dark&hide_border=true&border_radius=5.1&date_format=j%20M%5B%20Y%5D&card_width=810&card_height=208&fire=EB5454&currStreakNum=EBA203&background=45%2C1B3325A6%2C1D222CD4)
 
 <br>
-
-## Let's Connect
-
-<a href="mailto:sanchitbishwakarma91@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://x.com/retrysanchit">
-  <img src="https://img.shields.io/badge/X-181717?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-</a>
-
-<br><br>
-
-Made with ❤️ in Nepal
-
 </div>
